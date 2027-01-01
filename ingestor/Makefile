@@ -9,8 +9,8 @@
 #   make deploy-org-all INGESTOR_PROFILE=security BUCKET_PROFILE=logs \
 #     TRAIL_BUCKET=example-cloudtrail-bucket BUCKET_ACCOUNT=000000000000
 # ---------------------------------------------------------------------------
-INGESTOR_PROFILE ?= audit
-BUCKET_PROFILE   ?= log-archive
+INGESTOR_PROFILE ?= audit-admin
+BUCKET_PROFILE   ?= logs-admin
 REGION           ?= us-east-1
 TRAIL_BUCKET     ?=
 BUCKET_ACCOUNT   ?=
